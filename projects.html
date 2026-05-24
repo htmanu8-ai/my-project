@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects by Bhavani H T" />
+  <title>Projects | Bhavani </title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+  <canvas id="particleCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-brand"><span class="brand-letter">B</span>havani</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="projects.html" class="nav-link active">Projects</a></li>
+      <li><a href="education.html" class="nav-link">Education</a></li>
+      <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="page-wrapper">
+    <section class="page-hero">
+      <div class="page-hero-content reveal">
+        <div class="section-tag">My Work</div>
+        <h1 class="section-title">Featured <span class="highlight">Projects</span></h1>
+        <p>A collection of things I've built — with passion and purpose.</p>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="db">Database</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <div class="project-card reveal" data-category="web">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#0d1535,#3a1f8c);">
+            <div class="project-thumb-icon"><i class="fas fa-shopping-cart"></i></div>
+            <div class="project-thumb-overlay">
+              <a href="#" class="project-link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="project-link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span
+                class="project-tag">JavaScript</span></div>
+            <h3 class="project-title">E-Commerce Landing Page</h3>
+            <p class="project-desc">A fully responsive e-commerce landing page with product showcases, cart UI, and
+              smooth animations for a modern shopping experience.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="python">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#1a2354,#0d5020);">
+            <div class="project-thumb-icon"><i class="fab fa-python"></i></div>
+            <div class="project-thumb-overlay">
+              <a href="#" class="project-link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Tkinter</span>
+            </div>
+            <h3 class="project-title">Student Grade Manager</h3>
+            <p class="project-desc">A desktop application built with Python and Tkinter to manage student records,
+              calculate grades, and generate performance reports.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="db">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#1a2354,#5c2000);">
+            <div class="project-thumb-icon"><i class="fas fa-database"></i></div>
+            <div class="project-thumb-overlay">
+              <a href="#" class="project-link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span class="project-tag">SQL</span><span class="project-tag">MySQL</span></div>
+            <h3 class="project-title">Library Management System</h3>
+            <p class="project-desc">A database-driven system for managing library inventory, member records, borrowing
+              history, and fine calculations using MySQL.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="design">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#2a1060,#1a2354);">
+            <div class="project-thumb-icon"><i class="fab fa-figma"></i></div>
+            <div class="project-thumb-overlay">
+              <a href="#" class="project-link-btn" title="Figma"><i class="fab fa-figma"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span class="project-tag">Figma</span><span class="project-tag">UI/UX</span></div>
+            <h3 class="project-title">Mobile App UI Design</h3>
+            <p class="project-desc">A complete mobile app UI kit designed in Figma featuring onboarding screens,
+              dashboard layouts, and interactive components.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="web">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#0d1535,#1a5c2a);">
+            <div class="project-thumb-icon"><i class="fas fa-cloud-sun"></i></div>
+            <div class="project-thumb-overlay">
+              <a href="#" class="project-link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="project-link-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span class="project-tag">JavaScript</span><span
+                class="project-tag">API</span><span class="project-tag">CSS</span></div>
+            <h3 class="project-title">Weather Dashboard</h3>
+            <p class="project-desc">A real-time weather application using OpenWeatherMap API with animated weather icons
+              and 5-day forecasting.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="python">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#1a0f3a,#3a1f8c);">
+            <div class="project-thumb-icon"><i class="fas fa-brain"></i></div>
+            <div class="project-thumb-overlay">
+              <a href="#" class="project-link-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span class="project-tag">Python</span><span
+                class="project-tag">Pandas</span><span class="project-tag">ML</span></div>
+            <h3 class="project-title">Data Analysis Mini Project</h3>
+            <p class="project-desc">Exploratory data analysis using Pandas and Matplotlib to visualize and derive
+              insights from a real-world dataset.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Bhavani H T. Crafted with <span class="heart">♥</span> and code.</p>
+    <div class="footer-links"><a href="contact.html">Contact</a><a href="resume.docx" download>Resume</a></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.project-card').forEach(card => {
+          const show = filter === 'all' || card.dataset.category === filter;
+          card.style.transition = 'opacity 0.35s, transform 0.35s';
+          if (show) { card.style.opacity = '1'; card.style.transform = ''; card.style.display = ''; }
+          else { card.style.opacity = '0'; card.style.transform = 'scale(0.88)'; setTimeout(() => { card.style.display = 'none'; }, 350); }
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Certifications earned by Bhavani H T" />
+  <title>Certifications | Bhavani </title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+  <canvas id="particleCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-brand"><span class="brand-letter">B</span>havani</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="education.html" class="nav-link">Education</a></li>
+      <li><a href="certifications.html" class="nav-link active">Certifications</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="page-wrapper">
+    <section class="page-hero">
+      <div class="page-hero-content reveal">
+        <div class="section-tag">Achievements</div>
+        <h1 class="section-title">My <span class="highlight">Certifications</span></h1>
+        <p>Credentials earned through dedication and continuous learning.</p>
+      </div>
+    </section>
+
+    <section class="certs-section">
+
+      <!-- Notice Banner -->
+      <div class="reveal" style="margin-bottom:3rem;">
+        <div
+          style="background:rgba(201,168,76,0.07);border:1px solid var(--border-glow);border-radius:var(--radius-lg);padding:1.2rem 1.8rem;display:flex;align-items:center;gap:1rem;">
+          <i class="fas fa-info-circle" style="color:var(--gold-main);font-size:1.4rem;flex-shrink:0;"></i>
+          <p style="font-size:0.92rem;color:var(--text-muted);margin:0;">
+            Certificates will be uploaded soon. Below are the planned certifications. Use the <strong
+              style="color:var(--gold-light);">View</strong> button once the certificate images are added to the <code
+              style="background:rgba(255,255,255,0.05);padding:2px 6px;border-radius:4px;font-size:0.85rem;">certificates/</code>
+            folder.
+          </p>
+        </div>
+      </div>
+
+      <!-- Certs Grid -->
+      <div class="certs-grid">
+
+        <div class="cert-card reveal" id="cert-1">
+          <div class="cert-icon-wrap"><i class="fab fa-python"></i></div>
+          <div class="cert-title">Python Programming Fundamentals</div>
+          <div class="cert-issuer">Coursera / NPTEL</div>
+          <div class="cert-date"><i class="fas fa-calendar-alt" style="margin-right:4px;"></i>2024</div>
+          <div class="cert-actions">
+            <button class="cert-btn cert-btn-view"
+              onclick="openCertModal('Python Programming', 'Coursera / NPTEL', '2024', 'certificates/python.jpg')"
+              id="btn-view-cert1">
+              <i class="fas fa-eye"></i> View
+            </button>
+            <a href="certificates/python.jpg" download class="cert-btn cert-btn-dl" id="btn-dl-cert1">
+              <i class="fas fa-download"></i> Download
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" id="cert-2">
+          <div class="cert-icon-wrap"><i class="fas fa-globe"></i></div>
+          <div class="cert-title">Web Development Bootcamp</div>
+          <div class="cert-issuer">Udemy / freeCodeCamp</div>
+          <div class="cert-date"><i class="fas fa-calendar-alt" style="margin-right:4px;"></i>2024</div>
+          <div class="cert-actions">
+            <button class="cert-btn cert-btn-view"
+              onclick="openCertModal('Web Development Bootcamp', 'Udemy / freeCodeCamp', '2024', 'certificates/webdev.jpg')"
+              id="btn-view-cert2">
+              <i class="fas fa-eye"></i> View
+            </button>
+            <a href="certificates/webdev.jpg" download class="cert-btn cert-btn-dl" id="btn-dl-cert2">
+              <i class="fas fa-download"></i> Download
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" id="cert-3">
+          <div class="cert-icon-wrap"><i class="fas fa-database"></i></div>
+          <div class="cert-title">SQL & Database Management</div>
+          <div class="cert-issuer">Oracle / W3Schools</div>
+          <div class="cert-date"><i class="fas fa-calendar-alt" style="margin-right:4px;"></i>2024</div>
+          <div class="cert-actions">
+            <button class="cert-btn cert-btn-view"
+              onclick="openCertModal('SQL & Database Management', 'Oracle / W3Schools', '2024', 'certificates/sql.jpg')"
+              id="btn-view-cert3">
+              <i class="fas fa-eye"></i> View
+            </button>
+            <a href="certificates/sql.jpg" download class="cert-btn cert-btn-dl" id="btn-dl-cert3">
+              <i class="fas fa-download"></i> Download
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" id="cert-4">
+          <div class="cert-icon-wrap"><i class="fas fa-paint-brush"></i></div>
+          <div class="cert-title">UI/UX Design Essentials</div>
+          <div class="cert-issuer">Google / Figma Academy</div>
+          <div class="cert-date"><i class="fas fa-calendar-alt" style="margin-right:4px;"></i>2024</div>
+          <div class="cert-actions">
+            <button class="cert-btn cert-btn-view"
+              onclick="openCertModal('UI/UX Design Essentials', 'Google / Figma Academy', '2024', 'certificates/uiux.jpg')"
+              id="btn-view-cert4">
+              <i class="fas fa-eye"></i> View
+            </button>
+            <a href="certificates/uiux.jpg" download class="cert-btn cert-btn-dl" id="btn-dl-cert4">
+              <i class="fas fa-download"></i> Download
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" id="cert-5">
+          <div class="cert-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+          <div class="cert-title">Cyber Security Basics</div>
+          <div class="cert-issuer">NASSCOM / Cisco</div>
+          <div class="cert-date"><i class="fas fa-calendar-alt" style="margin-right:4px;"></i>2025</div>
+          <div class="cert-actions">
+            <button class="cert-btn cert-btn-view"
+              onclick="openCertModal('Cyber Security Basics', 'NASSCOM / Cisco', '2025', 'certificates/cybersec.jpg')"
+              id="btn-view-cert5">
+              <i class="fas fa-eye"></i> View
+            </button>
+            <a href="certificates/cybersec.jpg" download class="cert-btn cert-btn-dl" id="btn-dl-cert5">
+              <i class="fas fa-download"></i> Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Coming Soon Card -->
+        <div class="cert-card reveal" id="cert-soon" style="border-style:dashed; opacity:0.6; cursor:default;">
+          <div class="cert-icon-wrap" style="opacity:0.4;"><i class="fas fa-plus"></i></div>
+          <div class="cert-title" style="color:var(--text-muted);">More Coming Soon</div>
+          <div class="cert-issuer" style="color:var(--text-dim);">Continuously learning</div>
+          <div class="cert-date">—</div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- Certificate Modal -->
+  <div class="cert-modal-overlay" id="certModal">
+    <div class="cert-modal">
+      <div class="cert-modal-header">
+        <div class="cert-modal-title" id="modalTitle">Certificate</div>
+        <button class="cert-modal-close" id="modalClose" onclick="closeCertModal()"><i
+            class="fas fa-times"></i></button>
+      </div>
+      <div class="cert-modal-body">
+        <div id="certImgWrap">
+          <img src="" alt="Certificate" class="cert-modal-img" id="certModalImg" />
+        </div>
+        <div id="certPlaceholder" style="display:none; text-align:center; padding:3rem;">
+          <i class="fas fa-image"
+            style="font-size:3.5rem; color:var(--gold-main); opacity:0.4; display:block; margin-bottom:1rem;"></i>
+          <p style="color:var(--text-muted); font-size:0.95rem;">Certificate image will appear here once added to the
+            <code style="background:rgba(255,255,255,0.06);padding:2px 8px;border-radius:4px;">certificates/</code>
+            folder.</p>
+        </div>
+        <div class="cert-modal-info">
+          <div>
+            <div
+              style="font-size:0.78rem;font-weight:700;letter-spacing:1px;color:var(--gold-main);text-transform:uppercase;">
+              Issued By</div>
+            <div style="color:var(--text-primary);font-weight:600;margin-top:2px;" id="modalIssuer"></div>
+          </div>
+          <div>
+            <div
+              style="font-size:0.78rem;font-weight:700;letter-spacing:1px;color:var(--gold-main);text-transform:uppercase;">
+              Year</div>
+            <div style="color:var(--text-primary);font-weight:600;margin-top:2px;" id="modalYear"></div>
+          </div>
+          <a id="modalDownload" href="#" download class="btn btn-secondary"
+            style="font-size:0.85rem;padding:0.5rem 1.2rem;">
+            <i class="fas fa-download"></i> Download
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Bhavani H T. Crafted with <span class="heart">♥</span> and code.</p>
+    <div class="footer-links"><a href="contact.html">Contact</a><a href="resume.docx" download>Resume</a></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function openCertModal(title, issuer, year, imgSrc) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalIssuer').textContent = issuer;
+      document.getElementById('modalYear').textContent = year;
+      document.getElementById('modalDownload').href = imgSrc;
+
+      const img = document.getElementById('certModalImg');
+      const placeholder = document.getElementById('certPlaceholder');
+      img.src = imgSrc;
+      img.onload = () => { img.style.display = 'block'; placeholder.style.display = 'none'; };
+      img.onerror = () => { img.style.display = 'none'; placeholder.style.display = 'block'; };
+
+      document.getElementById('certModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeCertModal() {
+      document.getElementById('certModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('certModal').addEventListener('click', function (e) {
+      if (e.target === this) closeCertModal();
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCertModal(); });
+  </script>
+</body>
+
+</html>

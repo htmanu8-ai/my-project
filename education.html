@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Education background of Bhavani H T" />
+  <title>Education | Bhavani H T</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+  <canvas id="particleCanvas"></canvas>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-brand"><span class="brand-letter">B</span>havani</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="education.html" class="nav-link active">Education</a></li>
+      <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="page-wrapper">
+    <section class="page-hero">
+      <div class="page-hero-content reveal">
+        <div class="section-tag">Academic Journey</div>
+        <h1 class="section-title">My <span class="highlight">Education</span></h1>
+        <p>The foundations that shaped my knowledge and skills.</p>
+      </div>
+    </section>
+
+    <section class="education-section">
+
+      <!-- Timeline Header -->
+      <div style="display:flex; align-items:center; gap:1rem; margin-bottom:3rem;" class="reveal">
+        <div class="section-tag">Timeline</div>
+        <h2 class="section-title" style="margin:0; font-size:1.8rem;">Academic <span class="highlight">History</span></h2>
+      </div>
+
+      <!-- Education Cards -->
+      <div class="edu-card reveal">
+        <div class="edu-header">
+          <div>
+            <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+            <div class="edu-school"><i class="fas fa-university" style="margin-right:0.4rem;"></i>Pursuing — College Name</div>
+            <div class="edu-location"><i class="fas fa-map-marker-alt"></i> Karnataka, India</div>
+          </div>
+          <div class="edu-year">2023 – Present</div>
+        </div>
+        <div class="edu-grade"><i class="fas fa-star"></i> Currently Pursuing · 1st / 2nd Year</div>
+        <p style="font-size:0.88rem; color:var(--text-muted); margin-top:1rem; line-height:1.8;">
+          Currently pursuing a Bachelor's degree in Computer Applications with coursework covering Programming, Database Management, Web Technologies, Operating Systems, Data Structures, and Software Engineering.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.6rem; margin-top:1rem;">
+          <span class="interest-tag" style="font-size:0.78rem;"><i class="fas fa-code"></i> Programming</span>
+          <span class="interest-tag" style="font-size:0.78rem;"><i class="fas fa-database"></i> DBMS</span>
+          <span class="interest-tag" style="font-size:0.78rem;"><i class="fas fa-globe"></i> Web Tech</span>
+          <span class="interest-tag" style="font-size:0.78rem;"><i class="fas fa-network-wired"></i> Networking</span>
+        </div>
+        <i class="fas fa-graduation-cap edu-icon"></i>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-header">
+          <div>
+            <div class="edu-degree">Pre-University (PUC) — Science / Commerce</div>
+            <div class="edu-school"><i class="fas fa-school" style="margin-right:0.4rem;"></i>Pre-University College</div>
+            <div class="edu-location"><i class="fas fa-map-marker-alt"></i> Karnataka, India</div>
+          </div>
+          <div class="edu-year">2021 – 2023</div>
+        </div>
+        <div class="edu-grade"><i class="fas fa-award"></i> Completed with Distinction</div>
+        <p style="font-size:0.88rem; color:var(--text-muted); margin-top:1rem; line-height:1.8;">
+          Completed Pre-University education with strong academic performance. Developed critical thinking, analytical reasoning and foundational knowledge in science and mathematics.
+        </p>
+        <i class="fas fa-book edu-icon"></i>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-header">
+          <div>
+            <div class="edu-degree">Secondary School Certificate (SSLC / 10th Grade)</div>
+            <div class="edu-school"><i class="fas fa-school" style="margin-right:0.4rem;"></i>High School</div>
+            <div class="edu-location"><i class="fas fa-map-marker-alt"></i> Karnataka, India</div>
+          </div>
+          <div class="edu-year">2020 – 2021</div>
+        </div>
+        <div class="edu-grade"><i class="fas fa-star"></i> Completed with High Distinction</div>
+        <p style="font-size:0.88rem; color:var(--text-muted); margin-top:1rem; line-height:1.8;">
+          Completed secondary education with excellent grades. Built a strong academic foundation across subjects including Mathematics, Science, English, and Social Studies.
+        </p>
+        <i class="fas fa-school edu-icon"></i>
+      </div>
+
+      <!-- Skills & Courses Section -->
+      <div style="margin-top:4rem;" class="reveal">
+        <div class="section-tag">Learning & Development</div>
+        <h2 class="section-title" style="font-size:2rem; margin-bottom:2rem;">
+          Courses & <span class="highlight">Training</span>
+        </h2>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem;">
+
+          <div class="card reveal">
+            <div style="display:flex; align-items:center; gap:1rem; margin-bottom:1rem;">
+              <div style="width:48px;height:48px;border-radius:50%;background:rgba(201,168,76,0.12);border:1.5px solid var(--border-glow);display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--gold-main);">
+                <i class="fab fa-python"></i>
+              </div>
+              <div>
+                <div style="font-weight:700;color:var(--white);font-size:0.95rem;">Python Programming</div>
+                <div style="font-size:0.78rem;color:var(--violet-light);">Self-paced / Online</div>
+              </div>
+            </div>
+            <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.7;">Learned Python fundamentals, OOP concepts, file handling, and basic libraries like NumPy and Pandas.</p>
+          </div>
+
+          <div class="card reveal">
+            <div style="display:flex; align-items:center; gap:1rem; margin-bottom:1rem;">
+              <div style="width:48px;height:48px;border-radius:50%;background:rgba(201,168,76,0.12);border:1.5px solid var(--border-glow);display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--gold-main);">
+                <i class="fas fa-globe"></i>
+              </div>
+              <div>
+                <div style="font-weight:700;color:var(--white);font-size:0.95rem;">Web Development</div>
+                <div style="font-size:0.78rem;color:var(--violet-light);">Self-paced / Online</div>
+              </div>
+            </div>
+            <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.7;">Mastered HTML5, CSS3, JavaScript fundamentals, and responsive design techniques for modern web interfaces.</p>
+          </div>
+
+          <div class="card reveal">
+            <div style="display:flex; align-items:center; gap:1rem; margin-bottom:1rem;">
+              <div style="width:48px;height:48px;border-radius:50%;background:rgba(201,168,76,0.12);border:1.5px solid var(--border-glow);display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--gold-main);">
+                <i class="fas fa-database"></i>
+              </div>
+              <div>
+                <div style="font-weight:700;color:var(--white);font-size:0.95rem;">SQL & Database Design</div>
+                <div style="font-size:0.78rem;color:var(--violet-light);">Academic / Lab</div>
+              </div>
+            </div>
+            <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.7;">Learned relational database design, SQL queries, normalization, and MySQL database management.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="stats-grid reveal" style="margin-top:4rem;">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="stat-number" data-target="3" data-suffix="+">0</div>
+          <div class="stat-label">Years of Study</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-book-open"></i></div>
+          <div class="stat-number" data-target="15" data-suffix="+">0</div>
+          <div class="stat-label">Subjects Covered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+          <div class="stat-number" data-target="10" data-suffix="+">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+          <div class="stat-number" data-target="5" data-suffix="+">0</div>
+          <div class="stat-label">Certifications</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Bhavani H T. Crafted with <span class="heart">♥</span> and code.</p>
+    <div class="footer-links"><a href="contact.html">Contact</a><a href="resume.docx" download>Resume</a></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

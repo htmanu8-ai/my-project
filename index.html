@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhavani H T — Professional Portfolio | Developer, Designer & Problem Solver" />
+  <title>Bhavani| Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-letter">B</span>havani
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link active" id="nav-home">Home</a></li>
+      <li><a href="about.html" class="nav-link" id="nav-about">About</a></li>
+      <li><a href="projects.html" class="nav-link" id="nav-projects">Projects</a></li>
+      <li><a href="education.html" class="nav-link" id="nav-education">Education</a></li>
+      <li><a href="certifications.html" class="nav-link" id="nav-certifications">Certifications</a></li>
+      <li><a href="contact.html" class="nav-link" id="nav-contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text" id="heroText">
+        <div class="hero-greeting">
+          <span class="greeting-line"></span>
+          <p>Hello, I'm</p>
+        </div>
+        <h1 class="hero-name">
+          <span class="name-primary">Bhavani</span>
+          <span class="name-secondary">S</span>
+        </h1>
+        <div class="hero-roles">
+          <span class="role-prefix">I am a</span>
+          <span class="role-text" id="roleText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-desc">
+          Passionate about building elegant digital experiences and solving real-world problems through code and
+          creativity.
+        </p>
+        <div class="hero-cta">
+          <a href="projects.html" class="btn btn-primary" id="viewWorkBtn">
+            <span>View My Work</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="resume.docx" class="btn btn-secondary" id="downloadResumeBtn" download>
+            <i class="fas fa-download"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+        <div class="social-links">
+          <a href="mailto:bhavaniht@gmail.com" class="social-link" id="social-mail" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="#" class="social-link" id="social-linkedin" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="#" class="social-link" id="social-github" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" class="social-link" id="social-twitter" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap" id="heroImage">
+        <div class="image-ring ring-1"></div>
+        <div class="image-ring ring-2"></div>
+        <div class="image-ring ring-3"></div>
+        <div class="image-glow"></div>
+        <div class="profile-frame">
+          <img src="Bhavani.jpeg" alt="Bhavani H T" class="profile-photo" id="profilePhoto" />
+        </div>
+        <div class="badge badge-1">
+          <i class="fas fa-code"></i>
+          <span>Developer</span>
+        </div>
+        <div class="badge badge-2">
+          <i class="fas fa-star"></i>
+          <span>Designer</span>
+        </div>
+        <div class="badge badge-3">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Student</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="stats-grid">
+      <div class="stat-card" id="stat-1">
+        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+        <div class="stat-number" data-target="10">0</div>
+        <div class="stat-label">Projects Done</div>
+      </div>
+      <div class="stat-card" id="stat-2">
+        <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+        <div class="stat-number" data-target="5">0</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+      <div class="stat-card" id="stat-3">
+        <div class="stat-icon"><i class="fas fa-code"></i></div>
+        <div class="stat-number" data-target="3">0</div>
+        <div class="stat-label">Years Learning</div>
+      </div>
+      <div class="stat-card" id="stat-4">
+        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+        <div class="stat-number" data-target="8">0</div>
+        <div class="stat-label">Achievements</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Skills Peek -->
+  <section class="skills-peek">
+    <div class="container">
+      <div class="section-tag">What I Do</div>
+      <h2 class="section-title">Core <span class="highlight">Skills</span></h2>
+      <div class="skills-carousel">
+        <div class="skill-pill"><i class="fab fa-html5"></i> HTML5</div>
+        <div class="skill-pill"><i class="fab fa-css3-alt"></i> CSS3</div>
+        <div class="skill-pill"><i class="fab fa-js"></i> JavaScript</div>
+        <div class="skill-pill"><i class="fab fa-python"></i> Python</div>
+        <div class="skill-pill"><i class="fas fa-database"></i> SQL</div>
+        <div class="skill-pill"><i class="fab fa-react"></i> React</div>
+        <div class="skill-pill"><i class="fab fa-git-alt"></i> Git</div>
+        <div class="skill-pill"><i class="fab fa-figma"></i> Figma</div>
+        <!-- duplicate for infinite scroll -->
+        <div class="skill-pill"><i class="fab fa-html5"></i> HTML5</div>
+        <div class="skill-pill"><i class="fab fa-css3-alt"></i> CSS3</div>
+        <div class="skill-pill"><i class="fab fa-js"></i> JavaScript</div>
+        <div class="skill-pill"><i class="fab fa-python"></i> Python</div>
+        <div class="skill-pill"><i class="fas fa-database"></i> SQL</div>
+        <div class="skill-pill"><i class="fab fa-react"></i> React</div>
+        <div class="skill-pill"><i class="fab fa-git-alt"></i> Git</div>
+        <div class="skill-pill"><i class="fab fa-figma"></i> Figma</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Bhavani S. Crafted with <span class="heart">♥</span> and code.</p>
+    <div class="footer-links">
+      <a href="contact.html">Contact</a>
+      <a href="resume.docx" download>Resume</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+
+</html>

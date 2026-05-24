@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Bhavani H T — Student Developer & Designer" />
+  <title>About | Bhavani</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-brand"><span class="brand-letter">B</span>havani</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
+      <li><a href="about.html" class="nav-link active" id="nav-about">About</a></li>
+      <li><a href="projects.html" class="nav-link" id="nav-projects">Projects</a></li>
+      <li><a href="education.html" class="nav-link" id="nav-education">Education</a></li>
+      <li><a href="certifications.html" class="nav-link" id="nav-certifications">Certifications</a></li>
+      <li><a href="contact.html" class="nav-link" id="nav-contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Page Hero Banner -->
+  <div class="page-wrapper">
+    <section class="page-hero">
+      <div class="page-hero-content reveal">
+        <div class="section-tag">Get to know me</div>
+        <h1 class="section-title">About <span class="highlight">Me</span></h1>
+        <p>Passionate student, creator, and lifelong learner.</p>
+      </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-section">
+      <div class="about-grid">
+
+        <!-- Left: Image + Resume -->
+        <div class="about-image-col reveal-left">
+          <div class="about-img-frame">
+            <img src="Bhavani.jpeg" alt="Bhavani H T" id="aboutPhoto" />
+            <div class="about-img-overlay"></div>
+            <div class="about-img-caption">
+              <div>
+                <div class="about-name-tag">Bhavani</div>
+              </div>
+              <div class="about-role-tag">Student Developer</div>
+            </div>
+          </div>
+
+          <div class="about-resume-btns">
+            <a href="resume.docx" class="btn btn-primary" id="viewResumeBtn" target="_blank">
+              <i class="fas fa-eye"></i>
+              <span>View Resume</span>
+            </a>
+            <a href="resume.docx" class="btn btn-secondary" id="downloadResumeAboutBtn" download>
+              <i class="fas fa-download"></i>
+              <span>Download</span>
+            </a>
+          </div>
+
+          <!-- Quick Info -->
+          <div class="about-info-grid" style="margin-top:2rem;">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">India</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Status</span>
+              <span class="info-value">Open to Work</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value" style="font-size:0.82rem;">bhavaniht@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Languages</span>
+              <span class="info-value">English, Kannada</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Text Content -->
+        <div class="about-text-col reveal-right">
+          <div class="section-tag">My Story</div>
+          <h2 class="section-title" style="font-size:2rem;">
+            Crafting Digital <span class="highlight">Experiences</span>
+          </h2>
+
+          <p class="about-lead">
+            Hi! I'm Bhavani— a passionate student developer who loves turning ideas into beautiful, functional
+            digital experiences.
+          </p>
+          <p class="about-body">
+            I am currently pursuing my studies with a focus on Computer Science and technology. My journey in tech began
+            with curiosity about how websites and applications work, and it quickly evolved into a deep passion for
+            building them. I enjoy every step of the development process — from ideating and designing to coding and
+            deploying.
+          </p>
+          <p class="about-body">
+            I believe that great software isn't just functional — it's intuitive, accessible, and delightful to use.
+            This belief drives me to constantly learn new technologies, experiment with designs, and challenge myself
+            with new projects.
+          </p>
+          <p class="about-body">
+            When I'm not coding, you'll find me exploring the latest tech trends, working on design projects, or
+            contributing to my college community.
+          </p>
+
+          <!-- Skills with progress bars -->
+          <div class="skills-section">
+            <h3>Technical Skills</h3>
+            <div class="skill-bar-wrap reveal">
+              <div class="skill-bar-label"><span>HTML & CSS</span><span>90%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap reveal">
+              <div class="skill-bar-label"><span>JavaScript</span><span>75%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap reveal">
+              <div class="skill-bar-label"><span>Python</span><span>80%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap reveal">
+              <div class="skill-bar-label"><span>SQL & Databases</span><span>70%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+            <div class="skill-bar-wrap reveal">
+              <div class="skill-bar-label"><span>UI/UX Design</span><span>78%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="78"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interest Tags -->
+          <div class="interest-tags">
+            <span class="interest-tag"><i class="fas fa-globe"></i> Web Development</span>
+            <span class="interest-tag"><i class="fas fa-paint-brush"></i> UI/UX Design</span>
+            <span class="interest-tag"><i class="fas fa-robot"></i> Artificial Intelligence</span>
+            <span class="interest-tag"><i class="fas fa-shield-alt"></i> Cybersecurity</span>
+            <span class="interest-tag"><i class="fas fa-cloud"></i> Cloud Computing</span>
+            <span class="interest-tag"><i class="fas fa-database"></i> Data Science</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Bhavani. Crafted with <span class="heart">♥</span> and code.</p>
+    <div class="footer-links">
+      <a href="contact.html">Contact</a>
+      <a href="resume.docx" download>Resume</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Animate skill bars when visible
+    const barObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.querySelectorAll('.skill-bar-fill').forEach(fill => {
+            setTimeout(() => {
+              fill.style.width = fill.dataset.width + '%';
+            }, 200);
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.skills-section').forEach(el => barObserver.observe(el));
+  </script>
+</body>
+
+</html>
